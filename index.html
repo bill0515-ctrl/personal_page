@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>李柏誼｜玩家個人網站</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#141c31; --cyan:#55e6ff; --purple:#9b7bff; --text:#eef3ff; --muted:#a6b0ca; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif; color:var(--text); background:radial-gradient(ellipse at 80% 0%,#22204b 0,transparent 38%),var(--bg); }
+    header { max-width:1100px; margin:auto; padding:24px 6%; display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-weight:900; letter-spacing:2px; color:var(--cyan); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:14px; }
+    nav a:hover { color:var(--cyan); }
+    .hero { max-width:1100px; margin:auto; padding:90px 6% 110px; min-height:65vh; display:flex; flex-direction:column; justify-content:center; }
+    .tag { display:inline-block; border:1px solid #55e6ff55; color:var(--cyan); border-radius:30px; padding:8px 14px; font-size:13px; width:max-content; background:#55e6ff0d; }
+    h1 { font-size:clamp(42px,8vw,82px); line-height:1.1; margin:22px 0; letter-spacing:2px; }
+    h1 span { color:var(--cyan); text-shadow:0 0 30px #55e6ff55; }
+    .hero p { color:var(--muted); font-size:18px; max-width:600px; line-height:1.8; }
+    .btn { display:inline-block; margin-top:24px; padding:13px 22px; border-radius:10px; background:linear-gradient(100deg,var(--cyan),#8c9dff); color:#08101e; text-decoration:none; font-weight:800; }
+    section { max-width:1100px; margin:auto; padding:65px 6%; }
+    .section-title { font-size:32px; margin:0 0 10px; }
+    .subtitle { color:var(--muted); margin:0 0 30px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:linear-gradient(145deg,#19243d,#11182a); border:1px solid #ffffff12; padding:28px; border-radius:18px; transition:transform .2s,border-color .2s; }
+    .card:hover { transform:translateY(-6px); border-color:#55e6ff66; }
+    .emoji { font-size:42px; }
+    .card h3 { font-size:22px; margin:16px 0 8px; }
+    .card p { color:var(--muted); line-height:1.7; }
+    .about { background:#141c31aa; border:1px solid #ffffff12; border-radius:18px; padding:30px; line-height:1.8; color:var(--muted); }
+    .about strong { color:var(--cyan); }
+    footer { text-align:center; padding:35px 20px; color:#77839f; border-top:1px solid #ffffff10; font-size:13px; }
+    @media(max-width:600px) { header { flex-direction:column; gap:16px; } nav a { margin:0 9px; } .hero { padding-top:60px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">BBYI.GG</div>
+    <nav><a href="#about">關於我</a><a href="#games">我的遊戲</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="tag">🎮 PLAYER PROFILE / ONLINE</div>
+      <h1>嗨，我是<br><span>李柏誼</span></h1>
+      <p>遊戲玩家・探索新世界・享受每一場對戰<br>我的遊戲日常，就從這裡開始！</p>
+      <a class="btn" href="#games">查看我的遊戲 ↓</a>
+    </div>
+    <section id="about">
+      <h2 class="section-title">關於我</h2>
+      <p class="subtitle">玩家介紹 / PLAYER INTRO</p>
+      <div class="about">大家好，我叫 <strong>李柏誼</strong>！平常最喜歡玩遊戲，享受探索、合作和刺激的對戰時刻。歡迎來到我的個人小基地 😎</div>
+    </section>
+    <section id="games">
+      <h2 class="section-title">我的遊戲世界</h2>
+      <p class="subtitle">兩款心頭好，開玩就停不下來！</p>
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">🧱</div>
+          <h3>Roblox</h3>
+          <p>超多玩法、超多世界！喜歡探索不同遊戲模式，和朋友一起玩出新花樣。</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🎯</div>
+          <h3>三角洲行動</h3>
+          <p>戰術、合作與刺激任務！享受團隊配合和每一場充滿挑戰的戰局。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 李柏誼 · 個人玩家網站 | GG WP ✨</footer>
+</body>
+</html>
