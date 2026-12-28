@@ -15,6 +15,7 @@
     nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:14px; }
     nav a:hover { color:var(--cyan); }
     .hero { max-width:1100px; margin:auto; padding:90px 6% 110px; min-height:65vh; display:flex; flex-direction:column; justify-content:center; }
+    .avatar { width:120px; height:120px; object-fit:cover; object-position:center; border-radius:50%; border:3px solid var(--cyan); box-shadow:0 0 28px #55e6ff55; margin-bottom:28px; }
     .tag { display:inline-block; border:1px solid #55e6ff55; color:var(--cyan); border-radius:30px; padding:8px 14px; font-size:13px; width:max-content; background:#55e6ff0d; }
     h1 { font-size:clamp(42px,8vw,82px); line-height:1.1; margin:22px 0; letter-spacing:2px; }
     h1 span { color:var(--cyan); text-shadow:0 0 30px #55e6ff55; }
@@ -32,7 +33,7 @@
     .about { background:#141c31aa; border:1px solid #ffffff12; border-radius:18px; padding:30px; line-height:1.8; color:var(--muted); }
     .about strong { color:var(--cyan); }
     footer { text-align:center; padding:35px 20px; color:#77839f; border-top:1px solid #ffffff10; font-size:13px; }
-    @media(max-width:600px) { header { flex-direction:column; gap:16px; } nav a { margin:0 9px; } .hero { padding-top:60px; } }
+    @media(max-width:600px) { header { flex-direction:column; gap:16px; } nav a { margin:0 9px; } .hero { padding-top:60px; } .avatar { width:100px; height:100px; } }
   </style>
 </head>
 <body>
@@ -42,6 +43,7 @@
   </header>
   <main>
     <div class="hero">
+      <img class="avatar" src="profile.jpg" alt="李柏誼的個人頭貼">
       <div class="tag">🎮 PLAYER PROFILE / ONLINE</div>
       <h1>嗨，我是<br><span>李柏誼</span></h1>
       <p>遊戲玩家・探索新世界・享受每一場對戰<br>我的遊戲日常，就從這裡開始！</p>
